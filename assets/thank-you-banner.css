@@ -63,20 +63,20 @@
 .ccs-thanks a.ccs-thanks-cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
 /* Keep overlay headers positioned below the bar, as with the old fundraiser bar. */
 .ccs-thanks + .page-layout,.ccs-thanks + .fundraiser-announcement + .page-layout{position:relative}
-.ccs-thanks-narrow,.ccs-thanks-tiny{display:none}
-/* Phones: one slim line with a small text link instead of the big button. */
+.ccs-thanks-narrow{display:none}
+/* Phones: two short lines (thank-you + total) with a small text link instead of the big button. */
 @media(max-width:700px){
   .ccs-thanks-wide{display:none}
-  .ccs-thanks-narrow{display:inline}
+  .ccs-thanks-narrow{display:block}
   .ccs-thanks::after{height:2px}
-  .ccs-thanks-inner{justify-content:space-between;gap:10px;width:calc(100% - 28px);padding:2px 0 4px}
-  .ccs-thanks-copy{font-size:13px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
-  .ccs-thanks-copy strong{margin-right:5px;font-size:15px;letter-spacing:.03em}
-  .ccs-thanks a.ccs-thanks-cta{min-height:40px;padding:0 2px;background:none;color:#fff!important;font-size:11px;letter-spacing:.08em;text-decoration:underline!important;text-underline-offset:3px}
+  .ccs-thanks-inner{justify-content:space-between;gap:12px;width:calc(100% - 28px);padding:7px 0 9px}
+  .ccs-thanks-copy{font-size:13px;line-height:1.3;min-width:0}
+  .ccs-thanks-copy strong{display:block;margin:0;font-size:16px;letter-spacing:.03em}
+  .ccs-thanks a.ccs-thanks-cta{min-height:40px;padding:0 2px;background:none;color:#fff!important;font-size:11px;letter-spacing:.08em;text-decoration:underline!important;text-underline-offset:3px;white-space:nowrap}
   .ccs-thanks a.ccs-thanks-cta::after{content:" \203A";text-decoration:none}
   .ccs-thanks a.ccs-thanks-cta:hover{transform:none;box-shadow:none;color:#d9dbde!important}
 }
-@media(max-width:374px){.ccs-thanks .ccs-thanks-fam{display:none}.ccs-thanks .ccs-thanks-narrow{display:none}.ccs-thanks .ccs-thanks-tiny{display:inline}.ccs-thanks-copy strong{font-size:14px}.ccs-thanks-copy{font-size:12.5px}}
+@media(max-width:374px){.ccs-thanks .ccs-thanks-fall{display:none}.ccs-thanks-copy{font-size:12px}.ccs-thanks-inner{gap:8px;width:calc(100% - 24px)}.ccs-thanks a.ccs-thanks-cta{letter-spacing:.04em}.ccs-thanks-copy strong{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.ccs-thanks a.ccs-thanks-cta{transition:none}.ccs-thanks a.ccs-thanks-cta:hover{transform:none}}
 body.a11y-high-contrast .ccs-thanks{background:#000!important;color:#fff!important}
 body.a11y-high-contrast .ccs-thanks::after{background:#fff!important}
