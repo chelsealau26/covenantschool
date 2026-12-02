@@ -76,7 +76,7 @@
   .ccs-thanks a.ccs-thanks-cta::after{content:" \203A";text-decoration:none}
   .ccs-thanks a.ccs-thanks-cta:hover{transform:none;box-shadow:none;color:#d9dbde!important}
 }
-@media(max-width:374px){.ccs-thanks .ccs-thanks-fall{display:none}.ccs-thanks-copy{font-size:12px}.ccs-thanks-copy strong{font-size:15px}}
+@media(max-width:374px){.ccs-thanks .ccs-thanks-fall{display:none}.ccs-thanks-copy{font-size:12px}.ccs-thanks-inner{gap:8px;width:calc(100% - 24px)}.ccs-thanks a.ccs-thanks-cta{letter-spacing:.04em}.ccs-thanks-copy strong{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.ccs-thanks a.ccs-thanks-cta{transition:none}.ccs-thanks a.ccs-thanks-cta:hover{transform:none}}
 body.a11y-high-contrast .ccs-thanks{background:#000!important;color:#fff!important}
 body.a11y-high-contrast .ccs-thanks::after{background:#fff!important}

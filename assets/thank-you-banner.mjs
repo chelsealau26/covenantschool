@@ -8,7 +8,7 @@ export const THANKS_BANNER =
   '<aside class="ccs-thanks" aria-label="Fall fundraiser thank-you"><div class="ccs-thanks-inner">' +
   '<p class="ccs-thanks-copy"><strong>Thank you<span class="ccs-thanks-fam">, <span class="ccs-thanks-wide">Covenant </span>families</span>!</strong> ' +
   '<span class="ccs-thanks-wide">Together, you raised <b>$54,311</b> for our fall fundraiser and beat our $50,000 goal.</span>' +
-  '<span class="ccs-thanks-narrow"><b>$54,311</b> raised for our <span class="ccs-thanks-fall">fall </span>fundraiser</span></p>' +
+  '<span class="ccs-thanks-narrow">You raised <b>$54,311</b> for our <span class="ccs-thanks-fall">fall </span>fundraiser</span></p>' +
   '<a class="ccs-thanks-cta" href="/ways-to-give#sponsors"><span class="ccs-thanks-wide">Meet our&nbsp;</span>Sponsors</a>' +
   '</div></aside>';
 
