@@ -1,5 +1,6 @@
 import { EMPLOYMENT_FORM_PATH, handleEmploymentForm } from "./employment-form.mjs";
 import { hasEnded, isFundraiserPath, removeBanner, removeSitemapEntry, CLOSED_PAGE } from "./assets/fundraiser-lifecycle.mjs";
+import { showThanks, addThanks } from "./assets/thank-you-banner.mjs";
 import { chooseStateFor, pickChooseVersion } from "./assets/choose-window.mjs";
 import { PREVIEW_CSS_VERSION, PREVIEW_JS_VERSION, SILVER_CSS_VERSION } from "./assets/preview-version.mjs";
 import { PREVIEW_KEY, isLaunched, isPreview, isEftcPath, hideEftc, hideEftcSitemap, NOT_FOUND_PAGE, showLiveCredit, pickCreditVersion, redesignFor, isRedesignPath } from "./assets/eftc-launch.mjs";
@@ -82,6 +83,8 @@ export default {
       if (!isLaunched() && isPreview(url)) headers.set("X-Robots-Tag", "noindex");
       let text = await response.text();
       if (hasEnded()) text = path === "/sitemap.xml" ? removeSitemapEntry(text) : removeBanner(text);
+      // Fundraiser thank-you bar on every page through Dec 31, 2026.
+      if (path !== "/sitemap.xml" && showThanks()) text = addThanks(text);
       if (eftcHidden) text = path === "/sitemap.xml" ? hideEftcSitemap(text) : hideEftc(text);
       if (path !== "/sitemap.xml") text = pickCreditVersion(text, showLiveCredit(url));
       if (path !== "/sitemap.xml") text = pickChooseVersion(text, chooseStateFor(url, isPreview(url)));
