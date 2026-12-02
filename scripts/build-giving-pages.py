@@ -109,7 +109,7 @@ def help_strip(text):
 
 # ---------------------------------------------------------------- Ways to Give
 SPONSORS = [
-    ("Alfa Insurance, Sarza Agency", "https://www.google.com/search?q=alfa+insurance+sarza+agency", "alfa-insurance.png"),
+    ("Alfa Insurance, Sarza Agency", "https://www.alfainsurance.com/marcsarza", "alfa-insurance.png"),
     ("Anchor Point Therapy", "https://www.google.com/search?q=anchor+point+therapy+mobile+al", "anchor-point-therapy.jpg"),
     ("Belzona", "https://belzonaalabama.com/en/", "belzona.png"),
     ("C & J Machine", "https://www.google.com/search?q=c+%26+j+machine+%26+welding+inc", "cj-machine.jpg"),
@@ -121,7 +121,7 @@ SPONSORS = [
     ("Joe Cowart, Inc.", "https://www.google.com/search?q=joe+cowart+inc+theodore", "joe-cowart.png"),
     ("L&E Yataco Services, LLC", "https://www.leyatacoservicesllc.com/", "le-yataco-services.jpg"),
     ("Little Monkey Toes", "https://littlemonkeytoes.com/", "little-monkey-toes.png"),
-    ("Majestic Tire", "https://www.google.com/search?q=majestic+tire+mobile+al", "majestic-tire.png"),
+    ("Majestic Tire", "https://www.majestictire.net/", "majestic-tire.png"),
     ("Mobile Appliance", "https://mobileappliance.net/", "mobile-appliance.png"),
     ("Moe's Southwest Grill", "https://locations.moes.com/al/mobile/390-schillinger-rd-s", "moes-southwest-grill.png"),
     ("MW Counseling, LLC", "https://www.morganwalkercounseling.com/", "mw-counseling.jpg"),
