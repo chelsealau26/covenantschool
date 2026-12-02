@@ -1,0 +1,75 @@
+/* Fall fundraiser thank-you bar (through Dec 31, 2026). Navy with the site's metallic silver. */
+.ccs-thanks{
+  --thanks-navy:#153553;
+  --thanks-ink:#131c24;
+  --thanks-silver:linear-gradient(135deg,#f6f6f7 0%,#cfd0d2 30%,#f2f2f3 48%,#b9bbbe 72%,#e3e4e5 100%);
+  position:relative;
+  box-sizing:border-box;
+  width:100%;
+  background:var(--thanks-navy);
+  color:#fff;
+  font-family:"Open Sans",Arial,sans-serif;
+}
+.ccs-thanks::after{
+  content:"";
+  position:absolute;
+  left:0;right:0;bottom:0;
+  height:3px;
+  background:var(--thanks-silver);
+}
+.ccs-thanks-inner{
+  box-sizing:border-box;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px 28px;
+  width:calc(100% - 32px);
+  max-width:1120px;
+  margin:0 auto;
+  padding:10px 0 13px;
+}
+.ccs-thanks-copy{
+  margin:0;
+  font-size:15px;
+  line-height:1.4;
+  color:#fff;
+}
+.ccs-thanks-copy strong{
+  margin-right:8px;
+  font-family:Anton,"Open Sans",Arial,sans-serif;
+  font-weight:400;
+  font-size:20px;
+  letter-spacing:.02em;
+  text-transform:uppercase;
+}
+.ccs-thanks-copy b{font-weight:800}
+.ccs-thanks a.ccs-thanks-cta{
+  flex:0 0 auto;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:40px;
+  padding:8px 18px;
+  border-radius:6px;
+  background:var(--thanks-silver);
+  color:var(--thanks-ink)!important;
+  font:700 13px/1.2 "Open Sans",Arial,sans-serif;
+  letter-spacing:.07em;
+  text-transform:uppercase;
+  text-decoration:none!important;
+  transition:transform .2s,box-shadow .2s;
+}
+.ccs-thanks a.ccs-thanks-cta:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(0,0,0,.3)}
+.ccs-thanks a.ccs-thanks-cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
+/* Keep overlay headers positioned below the bar, as with the old fundraiser bar. */
+.ccs-thanks + .page-layout,.ccs-thanks + .fundraiser-announcement + .page-layout{position:relative}
+@media(max-width:700px){
+  .ccs-thanks-inner{justify-content:space-between;gap:12px;padding:9px 0 12px}
+  .ccs-thanks-copy{font-size:13px}
+  .ccs-thanks-copy strong{display:block;margin:0 0 1px;font-size:18px}
+  .ccs-thanks a.ccs-thanks-cta{min-height:44px;padding:6px 12px;font-size:12px;text-align:center;max-width:120px}
+}
+@media(prefers-reduced-motion:reduce){.ccs-thanks a.ccs-thanks-cta{transition:none}.ccs-thanks a.ccs-thanks-cta:hover{transform:none}}
+body.a11y-high-contrast .ccs-thanks{background:#000!important;color:#fff!important}
+body.a11y-high-contrast .ccs-thanks::after{background:#fff!important}
+body.a11y-high-contrast .ccs-thanks a.ccs-thanks-cta{background:#fff!important;color:#000!important}
