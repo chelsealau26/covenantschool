@@ -43,7 +43,7 @@ def contact(ICON, IMG, NEW_TAB, MAPS, pages):
          "<p>All of our elementary students (except K3) attend physical education, daily Bible, weekly Chapel, art, and music classes. Students in Grades 1–5 also have scheduled Science Labs to supplement regular classroom lessons. Middle school students attend Bible, Chapel, and PE, and may choose from a variety of elective classes, including art.</p><p>*Private instrument lessons are also available on campus.</p>",
          [btn("/curriculum", "Curriculum"), btn("/athletics", "Athletics")]),
         ("registration", "When does registration begin?",
-         "<p>Each year, we have an Open House in January to begin our fall registration process. Prospective parents and students are invited to visit our campus and classrooms and meet our teachers. Registration will be open to the public at the end of January / beginning of February and continues until classes are full.</p>",
+         "<p>Each year, we have an Open House in January to begin our fall registration process. Prospective parents and students are invited to visit our campus and classrooms and meet our teachers. Registration will be open to the public on January 15 and continues until classes are full.</p>",
          [btn("/new-student-application", "New Student Application", cls="gv-btn-gold"), btn("/tuition", "Tuition &amp; Fees")]),
         ("grades-online", "Do you offer online access to student grades?",
          """<p>We partner with FACTS Management to help streamline school operations for our families. In addition, the Covenant Christian School app gives all registered parents convenient access to:</p>
