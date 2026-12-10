@@ -14,7 +14,8 @@ def new_student(ICON, IMG, NEW_TAB):
       <p class="gv-lead">Explore how easy it is to become a part of Covenant Christian School and start your journey toward academic success and personal growth.</p>
       <div class="ns-hero-bottom">
         <div class="gv-actions">
-          <a class="gv-btn gv-btn-gold" href="{APPLY}"{NEW_TAB}>Apply Now</a>
+          <!--apply:open--><a class="gv-btn gv-btn-gold" href="{APPLY}"{NEW_TAB}>Apply Now</a><!--/apply:open-->
+          <!--apply:closed--><a class="gv-btn gv-btn-gold" href="tel:251-633-8055"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call the School Office</a><!--/apply:closed-->
           <a class="gv-btn gv-btn-ghost" href="{INFO}"{NEW_TAB}>Request More Information</a>
         </div>
       </div>
@@ -39,7 +40,8 @@ def new_student(ICON, IMG, NEW_TAB):
       <div class="ns-how-head" data-reveal>
         <h2 id="ns-how-title">How to Apply<span class="mv-dot" aria-hidden="true">.</span></h2>
         <p class="ns-how-note"><strong>Our application process begins in January.</strong> A non-refundable fee of $22.00 must be submitted with each application.</p>
-        <a class="gv-btn gv-btn-gold" href="{APPLY}"{NEW_TAB}>Apply Now</a>
+        <!--apply:open--><a class="gv-btn gv-btn-gold" href="{APPLY}"{NEW_TAB}>Apply Now</a><!--/apply:open-->
+        <!--apply:closed--><p class="ns-how-note">Online applications for the 2027&ndash;2028 school year open January 15. If you&rsquo;re interested in applying for the current school year, please call the school office at <a class="ns-tel" href="tel:251-633-8055">251-633-8055</a>.</p><!--/apply:closed-->
       </div>
       <div class="mv-timeline ns-journey">
         <div class="mv-track" aria-hidden="true"><span class="mv-progress"></span></div>
