@@ -256,6 +256,9 @@
     { id: "el", name: "Elementary · 1st-5th Grade", tuition: 7053, cur: 425, half: false, young: false },
     { id: "jh", name: "Junior High · 6th-8th Grade", tuition: 7229, cur: 425, half: false, young: false }
   ];
+  // Tuition comes from the rate chips on the page, so each school year's rates live in one place.
+  var chipRates = Array.prototype.map.call(document.querySelectorAll(".tu-chip[data-annual]"), function (c) { return +c.getAttribute("data-annual").replace(/[^0-9.]/g, ""); });
+  if (chipRates.length === PROGRAMS.length) PROGRAMS.forEach(function (p, i) { if (chipRates[i]) p.tuition = chipRates[i]; });
   var FACTS = { annual: 25, biannual: 25, quarterly: 55, monthly: 55 };
   var PAYMENTS = { annual: 1, biannual: 2, quarterly: 4, monthly: 11 };
   var list = document.getElementById("tu-kids"), add = document.getElementById("tu-add");
@@ -319,7 +322,7 @@
       var scr = kids.reduce(function (s, k) { return s + (k.p.young ? 20 : 30); }, 0);
       fee("New Student Screening Fee", scr);
       fee("Registration Fee ($200 per student, max $400 / family)", Math.min(400, 200 * kidsN));
-      fee("New Family Processing Fee", 150);
+      fee("New Family Processing Fee", +(family.getAttribute("data-new-family-fee") || 0));
       fee("FACTS Application Fee ($25 per student)", 25 * kidsN);
     } else {
       fee("Priority Re-Enrollment ($175 / student, max $350 / family)", Math.min(350, 175 * kidsN));
