@@ -23,6 +23,20 @@ def new_student(ICON, IMG, NEW_TAB):
     <a class="ns-scroll" href="#welcome" aria-label="Scroll to learn more"><span aria-hidden="true"></span></a>
   </section>
 
+  <!--openhouse:before--><section class="gv gv-section gv-white" id="open-house" aria-labelledby="ns-oh-title">
+    <div class="gv-wrap tu-acc-wrap">
+      <div class="tu-head tu-center" data-reveal>
+        <span class="gv-eyebrow">You&rsquo;re Invited</span>
+        <h2 id="ns-oh-title">2027&ndash;2028 School Year Open House<span class="mv-dot" aria-hidden="true">.</span></h2>
+        <p>Start in the gym to connect with a tour guide. You&rsquo;ll go on a guided tour of our campus, hear some information about our school, and make your way to the grade level classroom your student would be entering.</p>
+      </div>
+      <div style="max-width: 760px; margin: 0 auto;">
+      <ol class="tu-dates" data-reveal><li><span class="tu-cal" aria-hidden="true"><b>Jan</b><i>14</i></span><div><strong>Open House</strong><span class="tu-when">Thursday, January 14, 2027 &middot; 4:30&ndash;6:30 p.m. &middot; Meet in the gym</span></div></li></ol>
+      <p class="tu-fine" data-reveal>Applications open to Open House guests only on January 14, before they open to the public on January 15. Questions? Call the school office at <a class="ns-tel" href="tel:251-633-8055">251-633-8055</a>.</p>
+      </div>
+    </div>
+  </section><!--/openhouse:before-->
+
   <section class="gv gv-section gv-white ns-welcome" id="welcome" aria-labelledby="ns-welcome-title">
     <div class="gv-wrap ns-welcome-grid">
       <div class="ns-welcome-text">
