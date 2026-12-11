@@ -3,6 +3,7 @@ import { hasEnded, isFundraiserPath, removeBanner, removeSitemapEntry, CLOSED_PA
 import { showThanks, addThanks } from "./assets/thank-you-banner.mjs";
 import { chooseStateFor, pickChooseVersion } from "./assets/choose-window.mjs";
 import { applyStateFor, pickApplyVersion } from "./assets/apply-window.mjs";
+import { pickDatedBlocks } from "./assets/dated-blocks.mjs";
 import { PREVIEW_CSS_VERSION, PREVIEW_JS_VERSION, SILVER_CSS_VERSION } from "./assets/preview-version.mjs";
 import { PREVIEW_KEY, isLaunched, isPreview, isEftcPath, hideEftc, hideEftcSitemap, NOT_FOUND_PAGE, showLiveCredit, pickCreditVersion, redesignFor, isRedesignPath } from "./assets/eftc-launch.mjs";
 
@@ -91,6 +92,8 @@ export default {
       if (path !== "/sitemap.xml") text = pickChooseVersion(text, chooseStateFor(url, isPreview(url)));
       // New Student Application "Apply Now" buttons stay hidden until January 15, 2027.
       if (path !== "/sitemap.xml") text = pickApplyVersion(text, applyStateFor(url, isPreview(url)));
+      // Dated blocks: 2027–28 tuition (Dec 15, 2026) and the Open House invite (through Jan 14, 2027).
+      if (path !== "/sitemap.xml") text = pickDatedBlocks(text, url, isPreview(url));
       if (redesign && /^\/brand-guide/i.test(decoded)) headers.set("X-Robots-Tag", "noindex");
       // The new design (silver look), live for everyone since Nov 4, 2026.
       if (path !== "/sitemap.xml") {
